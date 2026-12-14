@@ -1,6 +1,4 @@
 import math
-import sys
-from pathlib import Path
 import json
 
 def hexagon_vertices(cx,cy,a):
